@@ -1,7 +1,5 @@
 ###Mappings
 
-List of all plugin mappings:
-
 | Mapping    | Command                            |
 |:----------:|:-----------------------------------|
 | `]]`       | jump to next Abaqus keyword        |
