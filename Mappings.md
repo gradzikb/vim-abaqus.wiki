@@ -12,8 +12,8 @@
 | `\C`       | insert empty comment line above    |
 | `\0`       | insert separator with title below  |
 | `\)`       | insert separator with title above  |
-| `\1`       | insert separator line type 1 below |
-| `\!`       | insert separator line type 1 above |
+| `\1`       | insert separator line below |
+| `\!`       | insert separator line above |
 | `8<Space-Bar>`| insert comment sign "**" (works only if "8" is in first column)|
 
 ###User guide
