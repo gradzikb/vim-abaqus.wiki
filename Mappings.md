@@ -14,7 +14,7 @@
 | `\)`       | insert separator with title above  |
 | `\1`       | insert separator line type 1 below |
 | `\!`       | insert separator line type 1 above |
-| `8<Space-Bar>`| insert comment sign "**" at the beginning of line (works only if 8 is in first column)|
+| `8<Space-Bar>`| insert comment sign "**" (works only if "8" is in first column)|
 
 ###User guide
 Detail information about the mappings with examples of use is in chapter 6 of [plugin documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt)
