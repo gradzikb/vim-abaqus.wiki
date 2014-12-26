@@ -18,4 +18,4 @@
 ###User guide
 Detail information about the mappings with examples of use is in chapter 6 of [plugin documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt)
 
-`:help abaqus-keywordCompletion`
+`:help abaqus-functions`
