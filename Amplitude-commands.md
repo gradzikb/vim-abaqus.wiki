@@ -1,0 +1,17 @@
+###Amplitude commands
+
+The plugin gives you commands to work with *AMPLITUDE data lines.
+The commands let you do basic operations like scaling & shifting
+or more complicated operations like resampling.
+
+####List of commands
+- AbaqusScale    - scale x and/or y data
+- AbaqusShift    - shift x and/or y data
+- AbaqusAddpoint - add new point
+- AbaqusResample - resample amplitude
+- AbaqusSwap     - swap x and y columns
+
+###User guide
+For more information please take a look into chapter 7 of [plugin documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt)
+
+`:help abaqus-ampCommands`
