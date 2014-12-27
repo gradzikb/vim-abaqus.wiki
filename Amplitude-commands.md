@@ -15,3 +15,6 @@ or more complicated operations like resampling.
 For more information please take a look into chapter 7 of [plugin documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt)
 
 `:help abaqus-ampCommands`
+
+
+![vimAbaqusAmpCmdScaleShift](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdScaleShift_2x.gif)
