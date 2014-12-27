@@ -16,5 +16,10 @@ For more information please take a look into chapter 7 of [plugin documentation]
 
 `:help abaqus-ampCommands`
 
+###Example of use
 
 ![vimAbaqusAmpCmdScaleShift](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdScaleShift_2x.gif)
+
+![vimAbaqusAmpCmdResample](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdResample_2x.gif)
+
+![vimAbaqusAmpCmdAddPoint](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdAddPoint_2x.gif)
