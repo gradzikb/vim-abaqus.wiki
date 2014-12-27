@@ -1,6 +1,6 @@
 ###Keyword completion
 
-Keyword completion is simple VIM omni-completion used to add Abaqus keyword definition.
+Keyword completion is VIM omni-completion used to add Abaqus keyword definition.
 
 ![vimAbaqusKeywordCompletion](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusKeywordCompletion.gif)
 
