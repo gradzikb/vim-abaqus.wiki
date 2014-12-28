@@ -4,5 +4,5 @@ Welcome to the vim-abaqus wiki!
 - [Keyword completion](https://github.com/gradzikb/vim-abaqus/wiki/Keyword completion)
 - [Amplitude commands](https://github.com/gradzikb/vim-abaqus/wiki/Amplitude commands)
 - [Mappings](https://github.com/gradzikb/vim-abaqus/wiki/Mappings)
-- [Trick & Tips](https://github.com/gradzikb/vim-abaqus/wiki/Trick and Tips)
+- [Trick & Tips](https://github.com/gradzikb/vim-abaqus/wiki/Trick & Tips)
 - [Example of usage](https://github.com/gradzikb/vim-abaqus/wiki/Example)
