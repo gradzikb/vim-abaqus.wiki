@@ -6,10 +6,10 @@ The supports are fixed in space and the punch will move down to perform 2 point 
 
 ####Workflow
 Steps to perform the example analysis is:
-1. get a mesh from any pre-processor you like, we can do a lot things in VIM but not meshing ;-)
-2. setup model in VIM ([see here])(http://youtu.be/cQ0ItTGFwLs)
-3. submit the analysis
-4. see results
+1.  get a mesh from any pre-processor you like, we can do a lot things in VIM but not meshing ;-)
+2.  setup model in VIM ([see here])(http://youtu.be/cQ0ItTGFwLs)
+3.  submit the analysis
+4.  see results
 
 ####Results
  
