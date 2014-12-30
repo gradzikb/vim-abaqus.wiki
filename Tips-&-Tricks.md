@@ -1,6 +1,6 @@
 ###List of all keywords
 
-To get list of all keyword from the library put asterisk '*' at the begoning of a line and run keyword completion `Ctrl-Tab`.
+To get list of all keyword from the library put asterisk '*' at the beginning of a line and run keyword completion `Ctrl-Tab`.
 
 ***
 
@@ -33,5 +33,11 @@ Just put cursor at line with *INCLUDE and use VIM
 ###Include files check
 
 You can use VIM `:checkpath` command to see if all your include paths are valid before you submit the analysis. 
+
+***
+
+###Abaqus Definition
+
+`[Ctrl-d` move you to Abaqus definition (nset/elset/surface/material/...) for name under the cursor. 
 
 ***
