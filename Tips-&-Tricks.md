@@ -17,7 +17,7 @@ For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blo
 
 ###File names completion
 
-If you work with many includes file you can use `Ctrl-xCtrl-f` for VIM file names completion feature
+If you work with many includes file you can use `Ctrl-x Ctrl-f` for VIM file names completion feature
 
 ![vimAbaqusFileCompletion](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusFileCompletion_2x.gif)
 
@@ -28,5 +28,10 @@ If you work with many includes file you can use `Ctrl-xCtrl-f` for VIM file name
 The plugin supports *INCLUDE syntax to work with include files.
 Just put cursor at line with *INCLUDE and use VIM 
 `gf` command to open include file in current window or `gF` to open include file in new window.
+
+***
+###Include files check
+
+You can use VIM `:checkpath` command to see if all your include paths are valid before you submit the analysis. 
 
 ***
