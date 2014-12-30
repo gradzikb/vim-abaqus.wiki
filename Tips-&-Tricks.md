@@ -1,6 +1,6 @@
 ###List of all keywords
 
-To get list of all keyword in the library put asterisk '*' and run keyword completion `Ctrl-Tab`.
+To get list of all keyword from the library put asterisk '*' at the begoning of a line and run keyword completion `Ctrl-Tab`.
 
 ***
 
@@ -12,3 +12,12 @@ For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blo
 `:help abaqus-numberFormat`
 
 ![vimAbaqusAmpCmdNumberFormat](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdNumberFormat_2x.gif)
+
+***
+
+###Jump to include file
+
+You can easily jum to include files. Just put cursor at line with *INCLUDE keyword and use
+`gf` to open include file in current window or `gF` open include file in new window.
+
+***
