@@ -17,7 +17,7 @@ For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blo
 
 ###Jump to include file
 
-The plugin support *INCLUDE syntax to work with include files.
+The plugin supports *INCLUDE syntax to work with include files.
 Just put cursor at line with *INCLUDE and use VIM 
 `gf` command to open include file in current window or `gF` to open include file in new window.
 
