@@ -9,7 +9,7 @@ The supports are fixed in space and the punch will be moved down to perform 3 po
 ####Workflow
 Steps to perform the example analysis are:
 - get a mesh from any pre-processor you like, we can do a lot things in VIM but not meshing ;-)
-- [setup model in VIM](http://youtu.be/cQ0ItTGFwLs)
+- setup model in VIM, [see here](http://youtu.be/cQ0ItTGFwLs)
 - submit the analysis
 - see results
 
