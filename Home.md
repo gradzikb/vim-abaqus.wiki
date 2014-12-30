@@ -5,4 +5,4 @@ Welcome to the vim-abaqus wiki!
 - [Amplitude commands](https://github.com/gradzikb/vim-abaqus/wiki/Amplitude-commands)
 - [Mappings](https://github.com/gradzikb/vim-abaqus/wiki/Mappings)
 - [Tips & Trick](https://github.com/gradzikb/vim-abaqus/wiki/Tips-&-Tricks)
-- [Example of usage](https://github.com/gradzikb/vim-abaqus/wiki/Example)
+- [Example](https://github.com/gradzikb/vim-abaqus/wiki/Example)
