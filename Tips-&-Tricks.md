@@ -15,6 +15,14 @@ For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blo
 
 ***
 
+###File names completion
+
+If you work with many includes file you can use `Ctrl-xCtrl-f` for VIM file names completion feature
+
+![vimAbaqusFileCompletion](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusFileCompletion_2x.gif)
+
+***
+
 ###Jump to include file
 
 The plugin supports *INCLUDE syntax to work with include files.
