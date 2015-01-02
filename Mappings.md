@@ -6,7 +6,7 @@
 | `[[`       | jump to previous Abaqus keyword    |
 | `Ctrl-Tab` | keyword completion                 |
 | `Alt-c`    | comment/uncomment current line     |
-| `Ctrl-c`   | comment/uncomment current line     |
+| `Ctrl-c`   | comment/uncomment current line (the same as ALt-c)    |
 | `\\`       | autoformating function             |
 | `\c`       | insert empty comment line below    |
 | `\C`       | insert empty comment line above    |
