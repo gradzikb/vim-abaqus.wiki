@@ -1,22 +1,14 @@
 ###List of all keywords
 
 To get list of all keyword from the library put asterisk '*' at the beginning of a line and run keyword completion `Ctrl-Tab`.
-
 ***
-
+###Abaqus Definition
+`[Ctrl-d` move you to nset/elset/surface/material abaqus definition for name under the cursor. 
+***
 ###Amplitude datalines format
-
 With the plugin you can in easy way change number format as you like.
 
 For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt).
 `:help abaqus-numberFormat`
 
 ![vimAbaqusAmpCmdNumberFormat](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdNumberFormat_2x.gif)
-
-***
-
-###Abaqus Definition
-
-`[Ctrl-d` move you to nset/elset/surface/material abaqus definition for name under the cursor. 
-
-***
