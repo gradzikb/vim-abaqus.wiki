@@ -18,7 +18,7 @@ For more information please take a look into chapter 7 of [plugin documentation]
 
 ###Example of use
 
-![vimAbaqusAmpCmdScaleShift](gifs/vimAbaqusAmpCmdScaleShift_2x.gif)
+![vimAbaqusAmpCmdScaleShift](https://raw.githubusercontent.com/gradzikb/vim-abaqus.wiki/gifs/vimAbaqusAmpCmdScaleShift_2x.gif)
 
 ![vimAbaqusAmpCmdResample](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdResample_2x.gif)
 
