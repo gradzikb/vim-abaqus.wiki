@@ -2,7 +2,7 @@
 
 Keyword completion is VIM omni-completion used to add Abaqus keyword definition.
 
-![vimAbaqusKeywordCompletion](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusKeywordCompletion.gif)
+![vimAbaqusKeywordCompletion](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusKeywordCompletion_2x.gif)
 
 ###Main features
 - works like any completion in VIM and is trigged by `Ctrl-Tab`
