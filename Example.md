@@ -4,7 +4,7 @@ To show how you can use VIM and Abaqus together lets do some simple example.
 The model includes two rigid bodies (punch & supports) and one deformable body (pipe).
 The supports are fixed in space and the punch will be moved down to perform 3 point bending of the pipe.
 
-![vimAbaqus_mesh](https://raw.githubusercontent.com/gradzikb/vim-abaqus/wiki/jpegs/3p_bending_mesh.jpg)
+![vimAbaqus_mesh](https://raw.githubusercontent.com/wiki/gradzikb/vim-abaqus/3p_bending_mesh.jpg)
 
 ####Workflow
 Steps to perform the example analysis are:
