@@ -23,3 +23,11 @@ For more information please take a look into chapter 7 of [plugin documentation]
 ![vimAbaqusAmpCmdResample](https://raw.githubusercontent.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdResample_2x.gif)
 
 ![vimAbaqusAmpCmdAddPoint](https://raw.githubusercontent.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdAddPoint_2x.gif)
+
+###Datalines number format
+Amplitude commands has one nice hidden option. They can control format of all numbers in the amplitude.
+For details check the [documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt).
+
+`:help abaqus-numberFormat`
+
+![vimAbaqusAmpCmdNumberFormat](https://raw.github.com/wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdNumberFormat_2x.gif)
