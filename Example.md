@@ -14,5 +14,6 @@ Steps to perform the example analysis are:
 - see results
 
 ####Results
+Stress distribution:
 
 ![vimAbaqus_mesh](https://raw.github.com/wiki/gradzikb/vim-abaqus/jpegs/3p_bending_stress.jpg)
