@@ -1,6 +1,6 @@
 ###Autoformating function
 
-The function is trigged with `<localleader><localleader>`.
+The function is trigged with `<localleader><localleader>` (`\\` with default settings).
 
 The function can be used to format:
 - abaqus keyword definition
