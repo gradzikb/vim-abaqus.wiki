@@ -7,7 +7,7 @@ or more complicated operations like resampling.
 ####List of commands
 - AbaqusScale    - scale x and/or y data
 - AbaqusShift    - shift x and/or y data
-- AbaqusAddpoint - add new point
+- AbaqusAddPoint - add new point
 - AbaqusResample - resample amplitude
 - AbaqusSwap     - swap x and y columns
 
