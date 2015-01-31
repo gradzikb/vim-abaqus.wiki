@@ -1,10 +1,3 @@
-###List of all keywords
-
-To get list of all keyword from the library put asterisk '*' at the beginning of a line and run keyword completion `Ctrl-Tab`.
-***
-###Abaqus Definition
-`[Ctrl-d` move you to nset/elset/surface/material abaqus definition for name under the cursor. 
-***
 ###Amplitude datalines format
 With the plugin you can in easy way change number format as you like.
 
