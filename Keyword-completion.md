@@ -2,7 +2,7 @@
 
 Keyword completion is simple VIM omni-completion working with Abaqus keywords.
 
-###Main features
+####Main features
 - works like any other completion in VIM and is trigged by `Ctrl-Tab`
 - let you add Abaqus keywords from a library
 - let you add keyword options for specific keyword
