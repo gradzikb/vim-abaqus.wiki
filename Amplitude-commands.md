@@ -16,7 +16,7 @@ For more information please take a look into chapter 7 of [plugin documentation]
 
 `:help abaqus-ampCommands`
 
-###Example of use
+###Examples
 
 ![vimAbaqusAmpCmdScaleShift](https://raw.githubusercontent.com//wiki/gradzikb/vim-abaqus/gifs/vimAbaqusAmpCmdScaleShift_2x.gif)
 
