@@ -1,7 +1,7 @@
 Welcome to the vim-abaqus wiki!
 
 Wiki pages is a place where you can find examples of selected plugin features.
-For sure will not find here examples of all features or detail explanation of them.
+For sure you will not find here examples of all features or detail explanation of them.
 
 Such place is the plugin [documentation](https://github.com/gradzikb/vim-abaqus/blob/master/doc/abaqus.txt) !
 
